@@ -12,9 +12,32 @@ padding: 0;
    --stroke-color: #1E293B;
    --text-color-primary: #f1f5f9;
    --text-color-secondary: #CBD5E1;
+
+--fontfamily: 'archivo' , sans-serif;
+--h1: 800 24px/135% var(--fontfamily);
+--h2: 800 16px/140% var(--fontfamily);
+--h3: 800 14px/140% var(--fontfamily);
+--text-span: 600 14px/145% var(--fontfamily);
+--text: 400 16px/140% var(--fontfamily);
+--text-sm: 400 14px/160% var(--fontfamily);
 }
     
 body {
+    font: var(--text);
     color: var(--text-color-primary);
     background-color: var(--bg-color);
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+   color: var(--brand-color-light);
+}
+
+h1, h2, h3 {
+  font: inherit;
 }
